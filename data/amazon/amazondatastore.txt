@@ -1538,3 +1538,6 @@ SEATTLE, WA, USA,Posted November 25, 2026,2026-11-25 23:35:28
 10615974,Sr. Data Engineer, WW Pricing Data and Insights,https://www.amazon.jobs/en/jobs/10615974/sr-data-engineer-ww-pricing-data-and-insights,Seattle, WA, USA,Posted November 27, 2026,2026-11-27 17:35:39
 10617124,Software Development Manager,https://www.amazon.jobs/en/jobs/10617124/software-development-manager,Redmond, WA, USA,Posted November 30, 2026,2026-11-30 20:35:39
 10617161,Controls Engineer, AWS Controls Engineering,https://www.amazon.jobs/en/jobs/10617161/controls-engineer-aws-controls-engineering,Chantilly, VA, USA,Posted November 30, 2026,2026-11-30 21:07:41
+10617195,Data Engineer, APM Video Science,https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science,Austin, TX, USA
+New York, NY, USA
+SEATTLE, WA, USA,Posted November 30, 2026,2026-11-30 21:35:42
