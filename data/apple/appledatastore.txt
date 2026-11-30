@@ -574,3 +574,4 @@
 200697071,Senior Software Engineer, Enterprise Technology Services,https://jobs.apple.com/en-us/details/200697071/senior-software-engineer-enterprise-technology-services,Sunnyvale,2026-11-30T18:35:58.180Z,2026-11-30 18:39:02
 200697096,Software & Tools Engineering Project Manager,https://jobs.apple.com/en-us/details/200697096/software-tools-engineering-project-manager,Austin,2026-11-30T19:06:31.702Z,2026-11-30 19:09:01
 200697105,Software & Tools Engineering Project Manager,https://jobs.apple.com/en-us/details/200697105/software-tools-engineering-project-manager,Austin,2026-11-30T20:22:43.699Z,2026-11-30 20:36:51
+200695350,Systems Software Engineer,https://jobs.apple.com/en-us/details/200695350/systems-software-engineer,San Diego,2026-11-30T22:53:53.749Z,2026-11-30 23:09:22
