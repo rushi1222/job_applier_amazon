@@ -584,3 +584,4 @@
 200695012,Senior System Security Software Engineer, Platform Attestation,https://jobs.apple.com/en-us/details/200695012/senior-system-security-software-engineer-platform-attestation,New York City,2026-12-01T18:34:59.907Z,2026-12-01 18:45:56
 200697285,Software Development Engineer, Vision Products Group,https://jobs.apple.com/en-us/details/200697285/software-development-engineer-vision-products-group,Sunnyvale,2026-12-01T19:50:47.073Z,2026-12-01 20:12:34
 200697281,Sr. Software Development Engineer, Vision Products Group,https://jobs.apple.com/en-us/details/200697281/sr-software-development-engineer-vision-products-group,Boulder,2026-12-01T19:50:46.392Z,2026-12-01 20:12:34
+200691725,Sr. Software Engineer, Enterprise Technology Services,https://jobs.apple.com/en-us/details/200691725/sr-software-engineer-enterprise-technology-services,Austin,2026-12-01T20:26:41.541Z,2026-12-01 20:43:03

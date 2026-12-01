@@ -1550,3 +1550,5 @@ Seattle, WA, USA,Posted November 30, 2026,2026-11-30 23:08:09
 10618236,Business Intel Engineer II - AMZ10409732,https://www.amazon.jobs/en/jobs/10618236/business-intel-engineer-ii-amz10409732,San Diego, CA, USA,Posted December 1, 2026,2026-12-01 19:38:41
 10618245,Data Engineer III - AMZ10479815,https://www.amazon.jobs/en/jobs/10618245/data-engineer-iii-amz10479815,Santa Clara, CA, USA
 SANTA CLARA, CA, USA,Posted December 1, 2026,2026-12-01 20:11:20
+10618295,IT App Dev Engr II - AMZ10564128,https://www.amazon.jobs/en/jobs/10618295/it-app-dev-engr-ii-amz10564128,Seattle, WA, USA
+SEATTLE, WA, USA,Posted December 1, 2026,2026-12-01 20:41:49
