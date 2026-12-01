@@ -581,3 +581,4 @@
 200697166,Security Software Engineering Manager - Platform and Frameworks,https://jobs.apple.com/en-us/details/200697166/security-software-engineering-manager-platform-and-frameworks,Cupertino,2026-12-01T16:29:43.390Z,2026-12-01 16:41:34
 200697073,Software Engineer - Darwin Server, Core OS ,https://jobs.apple.com/en-us/details/200697073/software-engineer-darwin-server-core-os,Cupertino,2026-12-01T17:00:35.757Z,2026-12-01 17:11:45
 200697094,Systems Software Engineer - Power Triage,https://jobs.apple.com/en-us/details/200697094/systems-software-engineer-power-triage,San Diego,2026-12-01T17:00:28.503Z,2026-12-01 17:11:45
+200695012,Senior System Security Software Engineer, Platform Attestation,https://jobs.apple.com/en-us/details/200695012/senior-system-security-software-engineer-platform-attestation,New York City,2026-12-01T18:34:59.907Z,2026-12-01 18:45:56
