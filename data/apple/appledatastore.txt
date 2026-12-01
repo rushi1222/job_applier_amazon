@@ -586,3 +586,4 @@
 200697281,Sr. Software Development Engineer, Vision Products Group,https://jobs.apple.com/en-us/details/200697281/sr-software-development-engineer-vision-products-group,Boulder,2026-12-01T19:50:46.392Z,2026-12-01 20:12:34
 200691725,Sr. Software Engineer, Enterprise Technology Services,https://jobs.apple.com/en-us/details/200691725/sr-software-engineer-enterprise-technology-services,Austin,2026-12-01T20:26:41.541Z,2026-12-01 20:43:03
 200695577,Software Engineer (Distributed Systems & Reliability), Infrastructure Services,https://jobs.apple.com/en-us/details/200695577/software-engineer-distributed-systems-reliability-infrastructure-services,Austin,2026-12-01T22:18:31.491Z,2026-12-01 22:39:36
+200680232,Software Engineer, Apple Ads,https://jobs.apple.com/en-us/details/200680232/software-engineer-apple-ads,Austin,2026-12-01T23:03:33.225Z,2026-12-01 23:11:07
