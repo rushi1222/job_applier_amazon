@@ -1565,3 +1565,5 @@ N.Reading, MA, USA,Posted December 1, 2026,2026-12-02 15:40:50
 10619164,Data Center Chief Engineer,https://www.amazon.jobs/en/jobs/10619164/data-center-chief-engineer,Wharton, TX, USA,Posted December 2, 2026,2026-12-02 18:45:57
 10618301,Business Intel Engineer III - AMZ10388957,https://www.amazon.jobs/en/jobs/10618301/business-intel-engineer-iii-amz10388957,New York, NY, USA,Posted December 1, 2026,2026-12-02 18:45:57
 10619380,Business Intel Engineer III - AMZ10388986,https://www.amazon.jobs/en/jobs/10619380/business-intel-engineer-iii-amz10388986,Chicago, IL, USA,Posted December 2, 2026,2026-12-02 19:09:24
+10619377,Software Dev Engineer III - AMZ10279640,https://www.amazon.jobs/en/jobs/10619377/software-dev-engineer-iii-amz10279640,Boston, MA, USA,Posted December 2, 2026,2026-12-02 19:38:53
+10619363,Business Intel Engineer III - AMZ10563926,https://www.amazon.jobs/en/jobs/10619363/business-intel-engineer-iii-amz10563926,Chicago, IL, USA,Posted December 2, 2026,2026-12-02 19:38:53
