@@ -1557,3 +1557,4 @@ SEATTLE, WA, USA,Posted December 1, 2026,2026-12-01 20:41:49
 MADISON, WI, USA,Posted December 1, 2026,2026-12-01 21:10:40
 10618439,Software Development Engineer, Ads Data Manager,https://www.amazon.jobs/en/jobs/10618439/software-development-engineer-ads-data-manager,New York, NY, USA,Posted December 1, 2026,2026-12-01 22:38:23
 10615982,Software Development Manager, Leo Autopilot,https://www.amazon.jobs/en/jobs/10615982/software-development-manager-leo-autopilot,Redmond, WA, USA,Posted December 1, 2026,2026-12-01 23:36:49
+10618786,Software Development Engineer III, Managed Operations (MO),https://www.amazon.jobs/en/jobs/10618786/software-development-engineer-iii-managed-operations-mo,Seattle, WA, USA,Posted December 2, 2026,2026-12-02 11:40:39
