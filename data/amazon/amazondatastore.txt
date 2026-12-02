@@ -1560,3 +1560,5 @@ MADISON, WI, USA,Posted December 1, 2026,2026-12-01 21:10:40
 10618786,Software Development Engineer III, Managed Operations (MO),https://www.amazon.jobs/en/jobs/10618786/software-development-engineer-iii-managed-operations-mo,Seattle, WA, USA,Posted December 2, 2026,2026-12-02 11:40:39
 10617664,Data Engineer II - AMZ27252.1,https://www.amazon.jobs/en/jobs/10617664/data-engineer-ii-amz27252-1,N.reading, MA, USA
 N.Reading, MA, USA,Posted December 1, 2026,2026-12-02 15:40:50
+10618300,Manager III, Software Dev - AMZ10587306,https://www.amazon.jobs/en/jobs/10618300/manager-iii-software-dev-amz10587306,New York, NY, USA,Posted December 1, 2026,2026-12-02 18:12:03
+10618304,Business Intel Engineer III - AMZ10388967,https://www.amazon.jobs/en/jobs/10618304/business-intel-engineer-iii-amz10388967,New York, NY, USA,Posted December 1, 2026,2026-12-02 18:12:03

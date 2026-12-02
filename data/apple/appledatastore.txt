@@ -589,3 +589,4 @@
 200680232,Software Engineer, Apple Ads,https://jobs.apple.com/en-us/details/200680232/software-engineer-apple-ads,Austin,2026-12-01T23:03:33.225Z,2026-12-01 23:11:07
 200697404,iOS Software Engineer - Video Applications,https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications,Cupertino,2026-12-02T01:33:04.877Z,2026-12-02 01:48:27
 200635416,Software Engineer, Applied Networking Security,https://jobs.apple.com/en-us/details/200635416/software-engineer-applied-networking-security,San Diego,2026-12-02T07:40:56.721Z,2026-12-02 07:45:41
+200697459,Data Scientist - Software Engineering,https://jobs.apple.com/en-us/details/200697459/data-scientist-software-engineering,Cupertino,2026-12-02T17:40:18.914Z,2026-12-02 18:13:16
