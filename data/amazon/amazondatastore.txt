@@ -1562,3 +1562,5 @@ MADISON, WI, USA,Posted December 1, 2026,2026-12-01 21:10:40
 N.Reading, MA, USA,Posted December 1, 2026,2026-12-02 15:40:50
 10618300,Manager III, Software Dev - AMZ10587306,https://www.amazon.jobs/en/jobs/10618300/manager-iii-software-dev-amz10587306,New York, NY, USA,Posted December 1, 2026,2026-12-02 18:12:03
 10618304,Business Intel Engineer III - AMZ10388967,https://www.amazon.jobs/en/jobs/10618304/business-intel-engineer-iii-amz10388967,New York, NY, USA,Posted December 1, 2026,2026-12-02 18:12:03
+10619164,Data Center Chief Engineer,https://www.amazon.jobs/en/jobs/10619164/data-center-chief-engineer,Wharton, TX, USA,Posted December 2, 2026,2026-12-02 18:45:57
+10618301,Business Intel Engineer III - AMZ10388957,https://www.amazon.jobs/en/jobs/10618301/business-intel-engineer-iii-amz10388957,New York, NY, USA,Posted December 1, 2026,2026-12-02 18:45:57
