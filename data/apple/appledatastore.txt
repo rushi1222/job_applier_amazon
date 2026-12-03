@@ -591,3 +591,4 @@
 200635416,Software Engineer, Applied Networking Security,https://jobs.apple.com/en-us/details/200635416/software-engineer-applied-networking-security,San Diego,2026-12-02T07:40:56.721Z,2026-12-02 07:45:41
 200697459,Data Scientist - Software Engineering,https://jobs.apple.com/en-us/details/200697459/data-scientist-software-engineering,Cupertino,2026-12-02T17:40:18.914Z,2026-12-02 18:13:16
 200697244,Systems Software Engineer,https://jobs.apple.com/en-us/details/200697244/systems-software-engineer,Cupertino,2026-12-02T20:00:30.176Z,2026-12-02 20:13:01
+200697575,Senior Backend Software Engineer, Platform Engineering,https://jobs.apple.com/en-us/details/200697575/senior-backend-software-engineer-platform-engineering,Austin,2026-12-02T23:45:53.268Z,2026-12-03 00:26:28
