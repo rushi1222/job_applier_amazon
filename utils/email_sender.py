@@ -4,8 +4,13 @@ Email notification sender
 import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
+from email.utils import make_msgid
 from datetime import datetime
+from zoneinfo import ZoneInfo
 import traceback
+
+# Day boundary for grouping emails into one thread per company
+THREAD_TZ = ZoneInfo('America/New_York')
 
 
 def send_failure_notification(company_name, error_message, email_config):
@@ -134,28 +139,26 @@ def send_job_notification(jobs_by_company, email_config):
                 print(f"  ⏭️  No matching jobs for {recipient}")
                 continue
             
-            # Create and send email
-            msg = MIMEMultipart('alternative')
-            company_names = ', '.join([name.upper() for name in filtered_jobs.keys()])
-            msg['Subject'] = f'🔔 {filtered_total} New Jobs: {company_names}'
-            msg['From'] = sender_email
-            msg['To'] = recipient
-            
-            # Create email body with filtered jobs
-            text_body = _format_email_text(filtered_jobs, filtered_total)
-            html_body = _format_email_html(filtered_jobs, filtered_total)
-            
-            part1 = MIMEText(text_body, 'plain')
-            part2 = MIMEText(html_body, 'html')
-            msg.attach(part1)
-            msg.attach(part2)
-            
-            # Send email via Gmail SMTP
+            # One email per company; same subject + References per company per day
+            # so Gmail groups the day's emails for a company into one thread
+            today = datetime.now(THREAD_TZ).strftime('%Y-%m-%d')
             print(f"  📤 Sending {filtered_total} jobs to {recipient}...")
             with smtplib.SMTP('smtp.gmail.com', 587) as server:
                 server.starttls()
                 server.login(sender_email, sender_password)
-                server.sendmail(sender_email, [recipient], msg.as_string())
+                for company_name, jobs in filtered_jobs.items():
+                    company_jobs = {company_name: jobs}
+                    thread_id = f'<jobs-{company_name.lower()}-{today}@job-scraper>'
+                    msg = MIMEMultipart('alternative')
+                    msg['Subject'] = f'🔔 New Jobs: {company_name.upper()} - {today}'
+                    msg['From'] = sender_email
+                    msg['To'] = recipient
+                    msg['Message-ID'] = make_msgid(domain='job-scraper')
+                    msg['In-Reply-To'] = thread_id
+                    msg['References'] = thread_id
+                    msg.attach(MIMEText(_format_email_text(company_jobs, len(jobs)), 'plain'))
+                    msg.attach(MIMEText(_format_email_html(company_jobs, len(jobs)), 'html'))
+                    server.sendmail(sender_email, [recipient], msg.as_string())
             
             print(f"  ✅ Email sent to {recipient}")
             success_count += 1
