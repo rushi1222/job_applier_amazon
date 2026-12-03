@@ -596,3 +596,5 @@
 200697461,RealityKit OS Integration Platform Rendering Software Engineer, Vision Products Software,https://jobs.apple.com/en-us/details/200697461/realitykit-os-integration-platform-rendering-software-engineer-vision-products-software,Sunnyvale,2026-12-03T02:48:46.222Z,2026-12-03 03:13:39
 200697542,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200697542/camera-embedded-software-engineer,Cupertino,2026-12-03T04:39:47.924Z,2026-12-03 04:44:49
 200697615,Embedded Software Infrastructure Engineer,https://jobs.apple.com/en-us/details/200697615/embedded-software-infrastructure-engineer,Cupertino,2026-12-03T14:19:36.510Z,2026-12-03 14:44:25
+200697522,Senior Software Engineering Manager, Agent Platform & Services - Apple Cloud Data & Intelligence,https://jobs.apple.com/en-us/details/200697522/senior-software-engineering-manager-agent-platform-services-apple-cloud-data-intelligence,Seattle Metro Area,2026-12-03T16:59:51.485Z,2026-12-03 17:11:39
+200697708,Software Engineer - Compute Networking,https://jobs.apple.com/en-us/details/200697708/software-engineer-compute-networking,Seattle,2026-12-03T16:55:49.410Z,2026-12-03 17:11:39
