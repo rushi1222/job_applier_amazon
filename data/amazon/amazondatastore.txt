@@ -1572,3 +1572,4 @@ N.Reading, MA, USA,Posted December 1, 2026,2026-12-02 15:40:50
 10620412,Business Intel Engineer III - AMZ10221848,https://www.amazon.jobs/en/jobs/10620412/business-intel-engineer-iii-amz10221848,Seattle, WA, USA
 SEATTLE, WA, USA,Posted December 3, 2026,2026-12-03 22:09:36
 10620422,Business Analyst III - AMZ10563743,https://www.amazon.jobs/en/jobs/10620422/business-analyst-iii-amz10563743,Nashville, TN, USA,Posted December 3, 2026,2026-12-03 22:09:36
+10619577,Software Development Engineer, Data Center Builder Tools,https://www.amazon.jobs/en/jobs/10619577/software-development-engineer-data-center-builder-tools,Denver, CO, USA,Posted December 3, 2026,2026-12-03 22:38:35
