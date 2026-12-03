@@ -604,3 +604,4 @@
 200697725,Web UI Software Engineer,https://jobs.apple.com/en-us/details/200697725/web-ui-software-engineer,Cupertino,2026-12-03T18:37:15.966Z,2026-12-03 18:46:37
 200697273,Sr Software Engineer, Siri User Experience Metrics and Data,https://jobs.apple.com/en-us/details/200697273/sr-software-engineer-siri-user-experience-metrics-and-data,Cupertino,2026-12-03T19:46:09.518Z,2026-12-03 20:11:50
 200697795,Senior Software Engineer, Vision Products Software,https://jobs.apple.com/en-us/details/200697795/senior-software-engineer-vision-products-software,Los Angeles,2026-12-03T21:28:46.414Z,2026-12-03 21:39:11
+200670706,Software Engineer - Universal Media,https://jobs.apple.com/en-us/details/200670706/software-engineer-universal-media,San Diego,2026-12-03T23:16:31.107Z,2026-12-03 23:38:09
