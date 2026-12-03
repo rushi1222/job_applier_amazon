@@ -1567,3 +1567,4 @@ N.Reading, MA, USA,Posted December 1, 2026,2026-12-02 15:40:50
 10619380,Business Intel Engineer III - AMZ10388986,https://www.amazon.jobs/en/jobs/10619380/business-intel-engineer-iii-amz10388986,Chicago, IL, USA,Posted December 2, 2026,2026-12-02 19:09:24
 10619377,Software Dev Engineer III - AMZ10279640,https://www.amazon.jobs/en/jobs/10619377/software-dev-engineer-iii-amz10279640,Boston, MA, USA,Posted December 2, 2026,2026-12-02 19:38:53
 10619363,Business Intel Engineer III - AMZ10563926,https://www.amazon.jobs/en/jobs/10619363/business-intel-engineer-iii-amz10563926,Chicago, IL, USA,Posted December 2, 2026,2026-12-02 19:38:53
+10620332,Senior Data Engineer, AWS Analytics Engineering,https://www.amazon.jobs/en/jobs/10620332/senior-data-engineer-aws-analytics-engineering,Seattle, WA, USA,Posted December 3, 2026,2026-12-03 20:10:38

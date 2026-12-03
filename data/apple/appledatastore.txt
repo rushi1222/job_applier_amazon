@@ -602,3 +602,4 @@
 200697505,Manager, Software Development Engineer in Test,https://jobs.apple.com/en-us/details/200697505/manager-software-development-engineer-in-test,Cupertino,2026-12-03T17:45:19.491Z,2026-12-03 18:13:19
 200697748,Cloud Infrastructure Software Engineer,https://jobs.apple.com/en-us/details/200697748/cloud-infrastructure-software-engineer,Cupertino,2026-12-03T18:42:23.996Z,2026-12-03 18:46:37
 200697725,Web UI Software Engineer,https://jobs.apple.com/en-us/details/200697725/web-ui-software-engineer,Cupertino,2026-12-03T18:37:15.966Z,2026-12-03 18:46:37
+200697273,Sr Software Engineer, Siri User Experience Metrics and Data,https://jobs.apple.com/en-us/details/200697273/sr-software-engineer-siri-user-experience-metrics-and-data,Cupertino,2026-12-03T19:46:09.518Z,2026-12-03 20:11:50
