@@ -606,3 +606,4 @@
 200697795,Senior Software Engineer, Vision Products Software,https://jobs.apple.com/en-us/details/200697795/senior-software-engineer-vision-products-software,Los Angeles,2026-12-03T21:28:46.414Z,2026-12-03 21:39:11
 200670706,Software Engineer - Universal Media,https://jobs.apple.com/en-us/details/200670706/software-engineer-universal-media,San Diego,2026-12-03T23:16:31.107Z,2026-12-03 23:38:09
 200697834,Software Engineer (Distributed Systems & Reliability), Infrastructure Services,https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services,Austin,2026-12-04T02:08:02.131Z,2026-12-04 02:13:26
+200697861,Embedded Software Engineer, Vision Products Software,https://jobs.apple.com/en-us/details/200697861/embedded-software-engineer-vision-products-software,Boulder,2026-12-04T04:55:51.009Z,2026-12-04 05:09:51
