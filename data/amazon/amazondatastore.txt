@@ -1573,3 +1573,5 @@ N.Reading, MA, USA,Posted December 1, 2026,2026-12-02 15:40:50
 SEATTLE, WA, USA,Posted December 3, 2026,2026-12-03 22:09:36
 10620422,Business Analyst III - AMZ10563743,https://www.amazon.jobs/en/jobs/10620422/business-analyst-iii-amz10563743,Nashville, TN, USA,Posted December 3, 2026,2026-12-03 22:09:36
 10619577,Software Development Engineer, Data Center Builder Tools,https://www.amazon.jobs/en/jobs/10619577/software-development-engineer-data-center-builder-tools,Denver, CO, USA,Posted December 3, 2026,2026-12-03 22:38:35
+10620877,Manager III, Software Dev - AMZ10403596,https://www.amazon.jobs/en/jobs/10620877/manager-iii-software-dev-amz10403596,Seattle, WA, USA
+SEATTLE, WA, USA,Posted December 4, 2026,2026-12-04 15:36:08
