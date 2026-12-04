@@ -607,3 +607,5 @@
 200670706,Software Engineer - Universal Media,https://jobs.apple.com/en-us/details/200670706/software-engineer-universal-media,San Diego,2026-12-03T23:16:31.107Z,2026-12-03 23:38:09
 200697834,Software Engineer (Distributed Systems & Reliability), Infrastructure Services,https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services,Austin,2026-12-04T02:08:02.131Z,2026-12-04 02:13:26
 200697861,Embedded Software Engineer, Vision Products Software,https://jobs.apple.com/en-us/details/200697861/embedded-software-engineer-vision-products-software,Boulder,2026-12-04T04:55:51.009Z,2026-12-04 05:09:51
+200697874,iOS Software Engineering Manager (Clock App and System), Intelligent System Experience,https://jobs.apple.com/en-us/details/200697874/ios-software-engineering-manager-clock-app-and-system-intelligent-system-experience,Cupertino,2026-12-04T16:05:07.131Z,2026-12-04 16:10:28
+200695953,Senior Software Engineer - Data,https://jobs.apple.com/en-us/details/200695953/senior-software-engineer-data,Santa Clara,2026-12-04T16:02:15.788Z,2026-12-04 16:10:28
