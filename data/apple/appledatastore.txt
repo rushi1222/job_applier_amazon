@@ -611,3 +611,5 @@
 200695953,Senior Software Engineer - Data,https://jobs.apple.com/en-us/details/200695953/senior-software-engineer-data,Santa Clara,2026-12-04T16:02:15.788Z,2026-12-04 16:10:28
 200697871,Software Quality Engineer - Instructional Products,https://jobs.apple.com/en-us/details/200697871/software-quality-engineer-instructional-products,Cupertino,2026-12-04T20:17:33.163Z,2026-12-04 20:36:58
 200675591,iOS Developer Tools Engineer – Car Experience, Wireless Technologies & Ecosystems,https://jobs.apple.com/en-us/details/200675591/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems,Cupertino,2026-12-04T21:11:54.030Z,2026-12-04 21:36:35
+200697987,Senior Software Engineer, Apple Services Engineering,https://jobs.apple.com/en-us/details/200697987/senior-software-engineer-apple-services-engineering,San Francisco,2026-12-04T22:08:12.847Z,2026-12-04 22:08:16
+200697977,Software Engineer, Apple Services Engineering,https://jobs.apple.com/en-us/details/200697977/software-engineer-apple-services-engineering,San Francisco,2026-12-04T22:07:24.826Z,2026-12-04 22:08:16
