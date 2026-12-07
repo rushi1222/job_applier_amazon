@@ -1583,3 +1583,4 @@ Tempe, AZ, USA,Posted December 4, 2026,2026-12-04 17:35:39
 10622002,Project Engineer, ADC West,https://www.amazon.jobs/en/jobs/10622002/project-engineer-adc-west,Culpeper, VA, USA,Posted December 7, 2026,2026-12-07 15:35:51
 10622227,Software Development Manager, ESCAPE,https://www.amazon.jobs/en/jobs/10622227/software-development-manager-escape,San Luis Obispo, CA, USA
 Seattle, WA, USA,Posted December 7, 2026,2026-12-07 18:10:00
+10622558,Sr. Software Development Engineer, Device Software, Vega OS,https://www.amazon.jobs/en/jobs/10622558/sr-software-development-engineer-device-software-vega-os,Irvine, CA, USA,Posted December 7, 2026,2026-12-07 19:43:39
