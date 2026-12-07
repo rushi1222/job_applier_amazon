@@ -621,3 +621,7 @@
 200698207,Software Applications Engineer - User Interface iOS,https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios,Seattle,2026-12-07T17:45:00.914Z,2026-12-07 18:11:12
 200698028,Home System Software - Photos and Intelligence Experiences,https://jobs.apple.com/en-us/details/200698028/home-system-software-photos-and-intelligence-experiences,Cupertino,2026-12-07T18:24:16.913Z,2026-12-07 18:38:06
 200693245,Home Energy Software Engineer,https://jobs.apple.com/en-us/details/200693245/home-energy-software-engineer,Cupertino,2026-12-07T19:15:49.428Z,2026-12-07 19:45:12
+200697513,Senior Software Engineer (Full Stack), G&A Solutions Engineering ,https://jobs.apple.com/en-us/details/200697513/senior-software-engineer-full-stack-g-a-solutions-engineering,San Francisco Bay Area,2026-12-07T20:05:39.155Z,2026-12-07 20:09:27
+200693630,Software Engineer, AI Tools - Retail & Marcom Engineering,https://jobs.apple.com/en-us/details/200693630/software-engineer-ai-tools-retail-marcom-engineering,Austin,2026-12-07T20:04:56.223Z,2026-12-07 20:09:27
+200693631,Senior Software Engineer, AI Tools - Retail & Marcom Engineering,https://jobs.apple.com/en-us/details/200693631/senior-software-engineer-ai-tools-retail-marcom-engineering,Austin,2026-12-07T20:04:33.641Z,2026-12-07 20:09:27
+200658427,AIML - Sr OS Software Engineer, Evaluation,https://jobs.apple.com/en-us/details/200658427/aiml-sr-os-software-engineer-evaluation,Cupertino,2026-12-07T19:54:39.512Z,2026-12-07 20:09:27
