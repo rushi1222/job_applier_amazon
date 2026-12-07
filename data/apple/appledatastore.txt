@@ -619,3 +619,4 @@
 200698017,Systems Software Engineer, Vision Products Team,https://jobs.apple.com/en-us/details/200698017/systems-software-engineer-vision-products-team,Sunnyvale,2026-12-05T03:44:01.095Z,2026-12-05 04:10:21
 200692732,Software Development Engineer (Test), Retail & Marcom Engineering,https://jobs.apple.com/en-us/details/200692732/software-development-engineer-test-retail-marcom-engineering,Austin,2026-12-07T17:46:03.219Z,2026-12-07 18:11:12
 200698207,Software Applications Engineer - User Interface iOS,https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios,Seattle,2026-12-07T17:45:00.914Z,2026-12-07 18:11:12
+200698028,Home System Software - Photos and Intelligence Experiences,https://jobs.apple.com/en-us/details/200698028/home-system-software-photos-and-intelligence-experiences,Cupertino,2026-12-07T18:24:16.913Z,2026-12-07 18:38:06
