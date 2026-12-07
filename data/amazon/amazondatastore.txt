@@ -1587,3 +1587,4 @@ Seattle, WA, USA,Posted December 7, 2026,2026-12-07 18:10:00
 10622645,Quality Assurance Engineer II - AMZ10564151,https://www.amazon.jobs/en/jobs/10622645/quality-assurance-engineer-ii-amz10564151,Sunnyvale, CA, USA,Posted December 7, 2026,2026-12-07 21:07:04
 10622630,Quality Assurance Engineer III - AMZ10618396,https://www.amazon.jobs/en/jobs/10622630/quality-assurance-engineer-iii-amz10618396,Irvine, CA, USA,Posted December 7, 2026,2026-12-07 21:07:04
 10622624,Software Dev Engineer III - AMZ10564069,https://www.amazon.jobs/en/jobs/10622624/software-dev-engineer-iii-amz10564069,Minneapolis, MN, USA,Posted December 7, 2026,2026-12-07 21:07:04
+10622722,Project Engineer, DC Construction, Data Center Construction,https://www.amazon.jobs/en/jobs/10622722/project-engineer-dc-construction-data-center-construction,Shreveport, LA, USA,Posted December 7, 2026,2026-12-07 22:35:52
