@@ -617,3 +617,5 @@
 200698026,Incubation Software Engineer - Proactive,https://jobs.apple.com/en-us/details/200698026/incubation-software-engineer-proactive,Cupertino,2026-12-05T00:29:44.436Z,2026-12-05 00:49:39
 200697971,Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity,https://jobs.apple.com/en-us/details/200697971/software-engineer-applied-ml-connected-experiences-sensing-connectivity,San Diego,2026-12-05T01:50:21.065Z,2026-12-05 02:11:55
 200698017,Systems Software Engineer, Vision Products Team,https://jobs.apple.com/en-us/details/200698017/systems-software-engineer-vision-products-team,Sunnyvale,2026-12-05T03:44:01.095Z,2026-12-05 04:10:21
+200692732,Software Development Engineer (Test), Retail & Marcom Engineering,https://jobs.apple.com/en-us/details/200692732/software-development-engineer-test-retail-marcom-engineering,Austin,2026-12-07T17:46:03.219Z,2026-12-07 18:11:12
+200698207,Software Applications Engineer - User Interface iOS,https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios,Seattle,2026-12-07T17:45:00.914Z,2026-12-07 18:11:12

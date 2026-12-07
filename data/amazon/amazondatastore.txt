@@ -1581,3 +1581,5 @@ Tempe, AZ, USA,Posted December 4, 2026,2026-12-04 17:35:39
 10621309,Software Development Engineer II, Amazon Teams,https://www.amazon.jobs/en/jobs/10621309/software-development-engineer-ii-amazon-teams,Herndon, VA, USA,Posted December 4, 2026,2026-12-04 19:07:02
 10619654,Software Development Manager, Software Defined Network Control Plane,https://www.amazon.jobs/en/jobs/10619654/software-development-manager-software-defined-network-control-plane,Redmond, WA, USA,Posted December 7, 2026,2026-12-07 03:39:15
 10622002,Project Engineer, ADC West,https://www.amazon.jobs/en/jobs/10622002/project-engineer-adc-west,Culpeper, VA, USA,Posted December 7, 2026,2026-12-07 15:35:51
+10622227,Software Development Manager, ESCAPE,https://www.amazon.jobs/en/jobs/10622227/software-development-manager-escape,San Luis Obispo, CA, USA
+Seattle, WA, USA,Posted December 7, 2026,2026-12-07 18:10:00
