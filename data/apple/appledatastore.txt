@@ -625,3 +625,4 @@
 200693630,Software Engineer, AI Tools - Retail & Marcom Engineering,https://jobs.apple.com/en-us/details/200693630/software-engineer-ai-tools-retail-marcom-engineering,Austin,2026-12-07T20:04:56.223Z,2026-12-07 20:09:27
 200693631,Senior Software Engineer, AI Tools - Retail & Marcom Engineering,https://jobs.apple.com/en-us/details/200693631/senior-software-engineer-ai-tools-retail-marcom-engineering,Austin,2026-12-07T20:04:33.641Z,2026-12-07 20:09:27
 200658427,AIML - Sr OS Software Engineer, Evaluation,https://jobs.apple.com/en-us/details/200658427/aiml-sr-os-software-engineer-evaluation,Cupertino,2026-12-07T19:54:39.512Z,2026-12-07 20:09:27
+200695971,Senior UI Software Engineer, Cocoa,https://jobs.apple.com/en-us/details/200695971/senior-ui-software-engineer-cocoa,Cupertino,2026-12-07T21:13:48.403Z,2026-12-07 21:36:54
