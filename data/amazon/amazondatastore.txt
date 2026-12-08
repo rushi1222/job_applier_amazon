@@ -1589,3 +1589,5 @@ Seattle, WA, USA,Posted December 7, 2026,2026-12-07 18:10:00
 10622624,Software Dev Engineer III - AMZ10564069,https://www.amazon.jobs/en/jobs/10622624/software-dev-engineer-iii-amz10564069,Minneapolis, MN, USA,Posted December 7, 2026,2026-12-07 21:07:04
 10622722,Project Engineer, DC Construction, Data Center Construction,https://www.amazon.jobs/en/jobs/10622722/project-engineer-dc-construction-data-center-construction,Shreveport, LA, USA,Posted December 7, 2026,2026-12-07 22:35:52
 10623180,Senior Business Intelligence Engineer III, AWS battery team,https://www.amazon.jobs/en/jobs/10623180/senior-business-intelligence-engineer-iii-aws-battery-team,Seattle, WA, USA,Posted December 8, 2026,2026-12-08 16:09:13
+10621966,Quality Assurance Engineer III - AMZ21815.5,https://www.amazon.jobs/en/jobs/10621966/quality-assurance-engineer-iii-amz21815-5,Austin, TX, USA,Posted December 7, 2026,2026-12-08 17:07:10
+10620937,Business Intel Engineer II - AMZ22536.5,https://www.amazon.jobs/en/jobs/10620937/business-intel-engineer-ii-amz22536-5,Seattle, WA, USA,Posted December 4, 2026,2026-12-08 17:07:10
