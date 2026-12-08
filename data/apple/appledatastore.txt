@@ -628,3 +628,4 @@
 200695971,Senior UI Software Engineer, Cocoa,https://jobs.apple.com/en-us/details/200695971/senior-ui-software-engineer-cocoa,Cupertino,2026-12-07T21:13:48.403Z,2026-12-07 21:36:54
 200698235,Software Engineer, Production Systems,https://jobs.apple.com/en-us/details/200698235/software-engineer-production-systems,San Diego,2026-12-07T22:24:46.436Z,2026-12-07 22:37:24
 200697851,Senior Software Engineer: Agentic Triage and Tooling,https://jobs.apple.com/en-us/details/200697851/senior-software-engineer-agentic-triage-and-tooling,Seattle,2026-12-07T22:19:17.360Z,2026-12-07 22:37:24
+200694595,Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems ,https://jobs.apple.com/en-us/details/200694595/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems,San Diego,2026-12-07T23:53:36.807Z,2026-12-08 00:19:02
