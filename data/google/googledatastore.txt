@@ -10953,3 +10953,4 @@
 75235639305347782,Data Center Operations Manager,https://www.google.com/about/careers/applications/jobs/results/75235639305347782-data-center-operations-manager?q=Data%20Engineer&location=USA&sort_by=date,N/A,None,2026-12-08 09:10:06
 107108282371318470,Data Center Operations Manager Server Operations,https://www.google.com/about/careers/applications/jobs/results/107108282371318470-data-center-operations-manager-server-operations?q=Data%20Engineer&location=USA&sort_by=date,N/A,None,2026-12-08 09:10:06
 75028931119325894,Data Center Technician,https://www.google.com/about/careers/applications/jobs/results/75028931119325894-data-center-technician?q=Data%20Engineer&location=USA&sort_by=date,N/A,None,2026-12-08 09:10:06
+122205676532310726,Asic Cad Ip Engineer Cloud Tpu,https://www.google.com/about/careers/applications/jobs/results/122205676532310726-asic-cad-ip-engineer-cloud-tpu?q=software%20developer&location=USA&sort_by=date,N/A,None,2026-12-08 10:09:50
