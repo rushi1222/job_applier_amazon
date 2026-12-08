@@ -632,3 +632,4 @@
 200697800,Software Development Engineer – Apps, Enterprise Technology Services,https://jobs.apple.com/en-us/details/200697800/software-development-engineer-apps-enterprise-technology-services,Sunnyvale,2026-12-08T18:30:27.023Z,2026-12-08 18:37:17
 200664148,Software Engineer - Core OS Telemetry, CoreOS ,https://jobs.apple.com/en-us/details/200664148/software-engineer-core-os-telemetry-coreos,San Diego,2026-12-08T18:51:13.379Z,2026-12-08 19:08:37
 200671798,Sr. Video Software Engineer, Camera & Photos,https://jobs.apple.com/en-us/details/200671798/sr-video-software-engineer-camera-photos,Seattle,2026-12-08T18:48:16.646Z,2026-12-08 19:08:37
+200680196,Software Engineer (Framework Solutions), AI & Data Platforms (AiDP),https://jobs.apple.com/en-us/details/200680196/software-engineer-framework-solutions-ai-data-platforms-aidp,Cupertino,2026-12-08T19:21:45.206Z,2026-12-08 19:37:39
