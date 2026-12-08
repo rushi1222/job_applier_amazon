@@ -629,3 +629,4 @@
 200698235,Software Engineer, Production Systems,https://jobs.apple.com/en-us/details/200698235/software-engineer-production-systems,San Diego,2026-12-07T22:24:46.436Z,2026-12-07 22:37:24
 200697851,Senior Software Engineer: Agentic Triage and Tooling,https://jobs.apple.com/en-us/details/200697851/senior-software-engineer-agentic-triage-and-tooling,Seattle,2026-12-07T22:19:17.360Z,2026-12-07 22:37:24
 200694595,Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems ,https://jobs.apple.com/en-us/details/200694595/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems,San Diego,2026-12-07T23:53:36.807Z,2026-12-08 00:19:02
+200697800,Software Development Engineer – Apps, Enterprise Technology Services,https://jobs.apple.com/en-us/details/200697800/software-development-engineer-apps-enterprise-technology-services,Sunnyvale,2026-12-08T18:30:27.023Z,2026-12-08 18:37:17
