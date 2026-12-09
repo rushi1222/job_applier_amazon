@@ -640,3 +640,4 @@
 200698588,Embedded Software Engineer - Thermal Management,https://jobs.apple.com/en-us/details/200698588/embedded-software-engineer-thermal-management,San Diego,2026-12-09T18:01:28.709Z,2026-12-09 18:12:09
 200698597,Senior Software Engineer - Apple Ads,https://jobs.apple.com/en-us/details/200698597/senior-software-engineer-apple-ads,Cupertino,2026-12-09T17:45:06.775Z,2026-12-09 18:12:09
 200698188,Senior Software Engineer, Apple Ads,https://jobs.apple.com/en-us/details/200698188/senior-software-engineer-apple-ads,Cupertino,2026-12-09T18:13:03.413Z,2026-12-09 18:39:22
+200694539,Senior Security Software Engineer - Secure Transports,https://jobs.apple.com/en-us/details/200694539/senior-security-software-engineer-secure-transports,Cupertino,2026-12-09T21:33:27.382Z,2026-12-09 21:38:11
