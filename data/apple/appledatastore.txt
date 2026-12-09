@@ -636,3 +636,4 @@
 200698482,Senior Computer Vision Software Engineer — Camera Technologies & Systems,https://jobs.apple.com/en-us/details/200698482/senior-computer-vision-software-engineer-camera-technologies-systems,Cupertino,2026-12-08T19:52:10.334Z,2026-12-08 20:10:17
 200697776,Software Development Engineer - Frameworks & AI/ML, Wireless Technologies & Ecosystems,https://jobs.apple.com/en-us/details/200697776/software-development-engineer-frameworks-ai-ml-wireless-technologies-ecosystems,Cupertino,2026-12-08T20:28:02.123Z,2026-12-08 20:37:11
 200698286,Tools and Automation Engineer, Vision Products Software,https://jobs.apple.com/en-us/details/200698286/tools-and-automation-engineer-vision-products-software,Seattle,2026-12-08T22:55:07.231Z,2026-12-08 23:09:37
+200698642,iOS Software Engineer, Health Research,https://jobs.apple.com/en-us/details/200698642/ios-software-engineer-health-research,Sunnyvale,2026-12-09T00:02:08.867Z,2026-12-09 00:19:49
