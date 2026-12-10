@@ -647,3 +647,4 @@
 200698602,Sr. Software Frameworks Engineer,https://jobs.apple.com/en-us/details/200698602/sr-software-frameworks-engineer,San Diego,2026-12-10T00:16:03.111Z,2026-12-10 00:22:08
 200698800,Tools and Automation Manager, Vision Products Software,https://jobs.apple.com/en-us/details/200698800/tools-and-automation-manager-vision-products-software,Boulder,2026-12-10T04:28:17.741Z,2026-12-10 04:44:04
 200680470,ISE, System Experience - Senior Software Engineer, macOS System Experience,https://jobs.apple.com/en-us/details/200680470/ise-system-experience-senior-software-engineer-macos-system-experience,Stroudsburg,2026-12-10T05:00:26.891Z,2026-12-10 05:12:56
+200698817,Senior Software Engineer, Apple Ads,https://jobs.apple.com/en-us/details/200698817/senior-software-engineer-apple-ads,Cupertino,2026-12-10T16:41:54.044Z,2026-12-10 17:11:33
