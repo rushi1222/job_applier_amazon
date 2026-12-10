@@ -645,3 +645,4 @@
 200698858,Software QA Engineer- Siri,https://jobs.apple.com/en-us/details/200698858/software-qa-engineer-siri,Cupertino,2026-12-09T22:51:50.333Z,2026-12-09 23:10:44
 200698900,Sr Software Engineer, GenAI Platform & Practice,https://jobs.apple.com/en-us/details/200698900/sr-software-engineer-genai-platform-practice,Cupertino,2026-12-09T22:51:10.225Z,2026-12-09 23:10:44
 200698602,Sr. Software Frameworks Engineer,https://jobs.apple.com/en-us/details/200698602/sr-software-frameworks-engineer,San Diego,2026-12-10T00:16:03.111Z,2026-12-10 00:22:08
+200698800,Tools and Automation Manager, Vision Products Software,https://jobs.apple.com/en-us/details/200698800/tools-and-automation-manager-vision-products-software,Boulder,2026-12-10T04:28:17.741Z,2026-12-10 04:44:04
