@@ -657,3 +657,4 @@
 200699218,Senior Software Engineer, Apple Data Platform,https://jobs.apple.com/en-us/details/200699218/senior-software-engineer-apple-data-platform,Cupertino,2026-12-11T05:01:58.947Z,2026-12-11 05:12:36
 200699215,Senior Software Engineer, Apple Data Platform,https://jobs.apple.com/en-us/details/200699215/senior-software-engineer-apple-data-platform,Seattle,2026-12-11T05:01:21.725Z,2026-12-11 05:12:36
 200698625,Software Developer Platform SRE,https://jobs.apple.com/en-us/details/200698625/software-developer-platform-sre,Seattle,2026-12-11T06:22:47.424Z,2026-12-11 06:51:03
+200699300,Software Engineer Security Server Applications, Enterprise Technology Services,https://jobs.apple.com/en-us/details/200699300/software-engineer-security-server-applications-enterprise-technology-services,Austin,2026-12-11T16:22:49.159Z,2026-12-11 16:41:50
