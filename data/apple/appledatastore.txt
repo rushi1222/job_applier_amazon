@@ -650,3 +650,5 @@
 200698817,Senior Software Engineer, Apple Ads,https://jobs.apple.com/en-us/details/200698817/senior-software-engineer-apple-ads,Cupertino,2026-12-10T16:41:54.044Z,2026-12-10 17:11:33
 200698930,AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software,https://jobs.apple.com/en-us/details/200698930/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software,Sunnyvale,2026-12-10T17:54:39.657Z,2026-12-10 18:12:35
 200699096,Sr Software Engineer,https://jobs.apple.com/en-us/details/200699096/sr-software-engineer,Seattle,2026-12-10T19:55:06.421Z,2026-12-10 20:11:26
+200690264,Software Development Engineer, System Experience - Proactive,https://jobs.apple.com/en-us/details/200690264/software-development-engineer-system-experience-proactive,Cupertino,2026-12-10T23:53:58.587Z,2026-12-11 00:24:18
+200699189,AIML - Sr OS Software Engineer, Evaluation,https://jobs.apple.com/en-us/details/200699189/aiml-sr-os-software-engineer-evaluation,Cupertino,2026-12-10T23:42:48.149Z,2026-12-11 00:24:18
