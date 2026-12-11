@@ -652,3 +652,4 @@
 200699096,Sr Software Engineer,https://jobs.apple.com/en-us/details/200699096/sr-software-engineer,Seattle,2026-12-10T19:55:06.421Z,2026-12-10 20:11:26
 200690264,Software Development Engineer, System Experience - Proactive,https://jobs.apple.com/en-us/details/200690264/software-development-engineer-system-experience-proactive,Cupertino,2026-12-10T23:53:58.587Z,2026-12-11 00:24:18
 200699189,AIML - Sr OS Software Engineer, Evaluation,https://jobs.apple.com/en-us/details/200699189/aiml-sr-os-software-engineer-evaluation,Cupertino,2026-12-10T23:42:48.149Z,2026-12-11 00:24:18
+200699187,Systems Software Engineer, Compute,https://jobs.apple.com/en-us/details/200699187/systems-software-engineer-compute,Cupertino,2026-12-11T01:15:46.405Z,2026-12-11 01:16:40
