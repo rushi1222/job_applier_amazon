@@ -653,3 +653,6 @@
 200690264,Software Development Engineer, System Experience - Proactive,https://jobs.apple.com/en-us/details/200690264/software-development-engineer-system-experience-proactive,Cupertino,2026-12-10T23:53:58.587Z,2026-12-11 00:24:18
 200699189,AIML - Sr OS Software Engineer, Evaluation,https://jobs.apple.com/en-us/details/200699189/aiml-sr-os-software-engineer-evaluation,Cupertino,2026-12-10T23:42:48.149Z,2026-12-11 00:24:18
 200699187,Systems Software Engineer, Compute,https://jobs.apple.com/en-us/details/200699187/systems-software-engineer-compute,Cupertino,2026-12-11T01:15:46.405Z,2026-12-11 01:16:40
+200695221,Software Engineering Manager, DevOps - Retail Engineering Apps & Services,https://jobs.apple.com/en-us/details/200695221/software-engineering-manager-devops-retail-engineering-apps-services,Sunnyvale,2026-12-11T05:02:44.027Z,2026-12-11 05:12:36
+200699218,Senior Software Engineer, Apple Data Platform,https://jobs.apple.com/en-us/details/200699218/senior-software-engineer-apple-data-platform,Cupertino,2026-12-11T05:01:58.947Z,2026-12-11 05:12:36
+200699215,Senior Software Engineer, Apple Data Platform,https://jobs.apple.com/en-us/details/200699215/senior-software-engineer-apple-data-platform,Seattle,2026-12-11T05:01:21.725Z,2026-12-11 05:12:36
