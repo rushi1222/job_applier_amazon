@@ -660,3 +660,6 @@
 200699300,Software Engineer Security Server Applications, Enterprise Technology Services,https://jobs.apple.com/en-us/details/200699300/software-engineer-security-server-applications-enterprise-technology-services,Austin,2026-12-11T16:22:49.159Z,2026-12-11 16:41:50
 200698583,Software Engineer (AI Solutions Product Manager), GSE LGS Solutions - IS&T ,https://jobs.apple.com/en-us/details/200698583/software-engineer-ai-solutions-product-manager-gse-lgs-solutions-is-t,San Francisco Bay Area,2026-12-11T19:34:20.174Z,2026-12-11 19:37:54
 200698292,Software Quality Engineer, Retail Engineering, IS&T,https://jobs.apple.com/en-us/details/200698292/software-quality-engineer-retail-engineering-is-t,Austin,2026-12-11T19:32:15.569Z,2026-12-11 19:37:54
+200698871,Senior Full Stack Software Engineer, Data Center Operations,https://jobs.apple.com/en-us/details/200698871/senior-full-stack-software-engineer-data-center-operations,Mesa,2026-12-11T20:04:51.290Z,2026-12-11 20:11:35
+200698827,AI Software Engineer,https://jobs.apple.com/en-us/details/200698827/ai-software-engineer,Cupertino,2026-12-11T20:02:20.753Z,2026-12-11 20:11:35
+200698779,Software Engineer: DevOps/Automation Engineer,https://jobs.apple.com/en-us/details/200698779/software-engineer-devops-automation-engineer,Cupertino,2026-12-11T19:56:26.535Z,2026-12-11 20:11:35
