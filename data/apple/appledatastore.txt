@@ -658,3 +658,5 @@
 200699215,Senior Software Engineer, Apple Data Platform,https://jobs.apple.com/en-us/details/200699215/senior-software-engineer-apple-data-platform,Seattle,2026-12-11T05:01:21.725Z,2026-12-11 05:12:36
 200698625,Software Developer Platform SRE,https://jobs.apple.com/en-us/details/200698625/software-developer-platform-sre,Seattle,2026-12-11T06:22:47.424Z,2026-12-11 06:51:03
 200699300,Software Engineer Security Server Applications, Enterprise Technology Services,https://jobs.apple.com/en-us/details/200699300/software-engineer-security-server-applications-enterprise-technology-services,Austin,2026-12-11T16:22:49.159Z,2026-12-11 16:41:50
+200698583,Software Engineer (AI Solutions Product Manager), GSE LGS Solutions - IS&T ,https://jobs.apple.com/en-us/details/200698583/software-engineer-ai-solutions-product-manager-gse-lgs-solutions-is-t,San Francisco Bay Area,2026-12-11T19:34:20.174Z,2026-12-11 19:37:54
+200698292,Software Quality Engineer, Retail Engineering, IS&T,https://jobs.apple.com/en-us/details/200698292/software-quality-engineer-retail-engineering-is-t,Austin,2026-12-11T19:32:15.569Z,2026-12-11 19:37:54
