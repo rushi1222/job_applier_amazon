@@ -665,3 +665,7 @@
 200698779,Software Engineer: DevOps/Automation Engineer,https://jobs.apple.com/en-us/details/200698779/software-engineer-devops-automation-engineer,Cupertino,2026-12-11T19:56:26.535Z,2026-12-11 20:11:35
 200691280,Software Engineer - Storage Substrate,https://jobs.apple.com/en-us/details/200691280/software-engineer-storage-substrate,San Francisco,2026-12-11T23:05:37.308Z,2026-12-11 23:10:52
 200699352,Software Engineer, Streaming Media Ecosystem Tech,https://jobs.apple.com/en-us/details/200699352/software-engineer-streaming-media-ecosystem-tech,Cupertino,2026-12-11T23:02:19.474Z,2026-12-11 23:10:52
+200699339,Software Developer, AI Workflows & Development Efficiency,https://jobs.apple.com/en-us/details/200699339/software-developer-ai-workflows-development-efficiency,Sunnyvale,2026-12-11T23:29:02.487Z,2026-12-11 23:37:24
+200699340,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200699340/camera-embedded-software-engineer,Cupertino,2026-12-11T23:28:31.174Z,2026-12-11 23:37:24
+200699328,Software Developer, AI Workflows & Development Efficiency,https://jobs.apple.com/en-us/details/200699328/software-developer-ai-workflows-development-efficiency,Sunnyvale,2026-12-11T23:28:17.654Z,2026-12-11 23:37:24
+200699190,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200699190/camera-embedded-software-engineer,Cupertino,2026-12-11T23:27:31.571Z,2026-12-11 23:37:24
