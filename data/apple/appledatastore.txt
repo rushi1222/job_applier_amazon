@@ -674,3 +674,4 @@
 200699588,CAD Software Engineer, Silicon Design Infrastructure,https://jobs.apple.com/en-us/details/200699588/cad-software-engineer-silicon-design-infrastructure,Austin,2026-12-14T18:25:24.164Z,2026-12-14 18:43:43
 200699586,CAD Software Engineer, Silicon Design Infrastructure,https://jobs.apple.com/en-us/details/200699586/cad-software-engineer-silicon-design-infrastructure,Cupertino,2026-12-14T18:24:36.021Z,2026-12-14 18:43:43
 200699408,AR/VR Software Engineer - Capture, Vision Products Software,https://jobs.apple.com/en-us/details/200699408/ar-vr-software-engineer-capture-vision-products-software,Sunnyvale,2026-12-14T19:25:18.821Z,2026-12-14 19:38:17
+200699213,Software Development Engineer in Test - Retail & Marcom Engineering ,https://jobs.apple.com/en-us/details/200699213/software-development-engineer-in-test-retail-marcom-engineering,Austin,2026-12-14T22:03:08.919Z,2026-12-14 22:11:01
