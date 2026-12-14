@@ -669,3 +669,5 @@
 200699340,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200699340/camera-embedded-software-engineer,Cupertino,2026-12-11T23:28:31.174Z,2026-12-11 23:37:24
 200699328,Software Developer, AI Workflows & Development Efficiency,https://jobs.apple.com/en-us/details/200699328/software-developer-ai-workflows-development-efficiency,Sunnyvale,2026-12-11T23:28:17.654Z,2026-12-11 23:37:24
 200699190,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200699190/camera-embedded-software-engineer,Cupertino,2026-12-11T23:27:31.571Z,2026-12-11 23:37:24
+200699391,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200699391/camera-embedded-software-engineer,Cupertino,2026-12-14T18:07:34.967Z,2026-12-14 18:12:27
+200699584,Finance Software Engineer,https://jobs.apple.com/en-us/details/200699584/finance-software-engineer,Austin,2026-12-14T18:02:48.625Z,2026-12-14 18:12:27
