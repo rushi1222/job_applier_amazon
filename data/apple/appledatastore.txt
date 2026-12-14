@@ -671,3 +671,5 @@
 200699190,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200699190/camera-embedded-software-engineer,Cupertino,2026-12-11T23:27:31.571Z,2026-12-11 23:37:24
 200699391,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200699391/camera-embedded-software-engineer,Cupertino,2026-12-14T18:07:34.967Z,2026-12-14 18:12:27
 200699584,Finance Software Engineer,https://jobs.apple.com/en-us/details/200699584/finance-software-engineer,Austin,2026-12-14T18:02:48.625Z,2026-12-14 18:12:27
+200699588,CAD Software Engineer, Silicon Design Infrastructure,https://jobs.apple.com/en-us/details/200699588/cad-software-engineer-silicon-design-infrastructure,Austin,2026-12-14T18:25:24.164Z,2026-12-14 18:43:43
+200699586,CAD Software Engineer, Silicon Design Infrastructure,https://jobs.apple.com/en-us/details/200699586/cad-software-engineer-silicon-design-infrastructure,Cupertino,2026-12-14T18:24:36.021Z,2026-12-14 18:43:43
