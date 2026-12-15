@@ -677,3 +677,4 @@
 200699213,Software Development Engineer in Test - Retail & Marcom Engineering ,https://jobs.apple.com/en-us/details/200699213/software-development-engineer-in-test-retail-marcom-engineering,Austin,2026-12-14T22:03:08.919Z,2026-12-14 22:11:01
 200699620,System Software Performance Engineer,  Home Platforms Software,https://jobs.apple.com/en-us/details/200699620/system-software-performance-engineer-home-platforms-software,Cupertino,2026-12-14T22:16:17.715Z,2026-12-14 22:38:30
 200699591,File Systems Software Engineer,https://jobs.apple.com/en-us/details/200699591/file-systems-software-engineer,Cupertino,2026-12-14T22:16:13.678Z,2026-12-14 22:38:30
+200699664,Software Engineering Manager, ACDI,https://jobs.apple.com/en-us/details/200699664/software-engineering-manager-acdi,Cupertino,2026-12-15T00:02:47.864Z,2026-12-15 00:23:54
