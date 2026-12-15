@@ -683,3 +683,6 @@
 200699711,Senior Software Engineer , watchOS Intelligence - Watch Software,https://jobs.apple.com/en-us/details/200699711/senior-software-engineer-watchos-intelligence-watch-software,Cupertino,2026-12-15T12:13:29.922Z,2026-12-15 13:12:10
 200699875,Software Development Engineer in Test,https://jobs.apple.com/en-us/details/200699875/software-development-engineer-in-test,San Diego,2026-12-15T19:06:03.069Z,2026-12-15 19:09:58
 200699081,Software Data Engineer, Sensing & Connectivity,https://jobs.apple.com/en-us/details/200699081/software-data-engineer-sensing-connectivity,Cupertino,2026-12-15T19:01:15.110Z,2026-12-15 19:09:58
+200699714,Darwin Server Software Quality Manager,https://jobs.apple.com/en-us/details/200699714/darwin-server-software-quality-manager,Cupertino,2026-12-15T20:07:15.884Z,2026-12-15 20:11:25
+200699887,Senior Software Engineer, LLM Test Architect — Private Cloud Compute,https://jobs.apple.com/en-us/details/200699887/senior-software-engineer-llm-test-architect-private-cloud-compute,Seattle,2026-12-15T20:06:10.718Z,2026-12-15 20:11:25
+200699666,Sr. Software Big Data Engineer - Apple Services Engineering,https://jobs.apple.com/en-us/details/200699666/sr-software-big-data-engineer-apple-services-engineering,Seattle,2026-12-15T19:52:17.423Z,2026-12-15 20:11:25
