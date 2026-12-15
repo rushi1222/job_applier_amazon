@@ -680,3 +680,4 @@
 200699664,Software Engineering Manager, ACDI,https://jobs.apple.com/en-us/details/200699664/software-engineering-manager-acdi,Cupertino,2026-12-15T00:02:47.864Z,2026-12-15 00:23:54
 200696401,ISE, System Experience - Senior Software Engineer, macOS System Experience,https://jobs.apple.com/en-us/details/200696401/ise-system-experience-senior-software-engineer-macos-system-experience,East Northport,2026-12-15T00:49:05.753Z,2026-12-15 00:58:05
 200699071,Product Manager — Developer Experience, Generative AI,https://jobs.apple.com/en-us/details/200699071/product-manager-developer-experience-generative-ai,Sunnyvale,2026-12-15T03:57:12.715Z,2026-12-15 04:12:59
+200699711,Senior Software Engineer , watchOS Intelligence - Watch Software,https://jobs.apple.com/en-us/details/200699711/senior-software-engineer-watchos-intelligence-watch-software,Cupertino,2026-12-15T12:13:29.922Z,2026-12-15 13:12:10
