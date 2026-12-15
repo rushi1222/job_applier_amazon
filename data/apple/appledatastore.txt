@@ -686,3 +686,4 @@
 200699714,Darwin Server Software Quality Manager,https://jobs.apple.com/en-us/details/200699714/darwin-server-software-quality-manager,Cupertino,2026-12-15T20:07:15.884Z,2026-12-15 20:11:25
 200699887,Senior Software Engineer, LLM Test Architect — Private Cloud Compute,https://jobs.apple.com/en-us/details/200699887/senior-software-engineer-llm-test-architect-private-cloud-compute,Seattle,2026-12-15T20:06:10.718Z,2026-12-15 20:11:25
 200699666,Sr. Software Big Data Engineer - Apple Services Engineering,https://jobs.apple.com/en-us/details/200699666/sr-software-big-data-engineer-apple-services-engineering,Seattle,2026-12-15T19:52:17.423Z,2026-12-15 20:11:25
+200699891,Software Engineer, cloudOS Services,https://jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services,Seattle,2026-12-15T20:15:19.854Z,2026-12-15 20:39:44
