@@ -681,3 +681,5 @@
 200696401,ISE, System Experience - Senior Software Engineer, macOS System Experience,https://jobs.apple.com/en-us/details/200696401/ise-system-experience-senior-software-engineer-macos-system-experience,East Northport,2026-12-15T00:49:05.753Z,2026-12-15 00:58:05
 200699071,Product Manager — Developer Experience, Generative AI,https://jobs.apple.com/en-us/details/200699071/product-manager-developer-experience-generative-ai,Sunnyvale,2026-12-15T03:57:12.715Z,2026-12-15 04:12:59
 200699711,Senior Software Engineer , watchOS Intelligence - Watch Software,https://jobs.apple.com/en-us/details/200699711/senior-software-engineer-watchos-intelligence-watch-software,Cupertino,2026-12-15T12:13:29.922Z,2026-12-15 13:12:10
+200699875,Software Development Engineer in Test,https://jobs.apple.com/en-us/details/200699875/software-development-engineer-in-test,San Diego,2026-12-15T19:06:03.069Z,2026-12-15 19:09:58
+200699081,Software Data Engineer, Sensing & Connectivity,https://jobs.apple.com/en-us/details/200699081/software-data-engineer-sensing-connectivity,Cupertino,2026-12-15T19:01:15.110Z,2026-12-15 19:09:58
