@@ -688,3 +688,4 @@
 200699666,Sr. Software Big Data Engineer - Apple Services Engineering,https://jobs.apple.com/en-us/details/200699666/sr-software-big-data-engineer-apple-services-engineering,Seattle,2026-12-15T19:52:17.423Z,2026-12-15 20:11:25
 200699891,Software Engineer, cloudOS Services,https://jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services,Seattle,2026-12-15T20:15:19.854Z,2026-12-15 20:39:44
 200699895,Staff Software Engineer, Evaluation Data and Analytics - AI Evaluation Platform,https://jobs.apple.com/en-us/details/200699895/staff-software-engineer-evaluation-data-and-analytics-ai-evaluation-platform,Seattle,2026-12-16T20:11:04.293Z,2026-12-16 20:37:20
+200700440,AIML Resident - Cellular Software AIML,https://jobs.apple.com/en-us/details/200700440/aiml-resident-cellular-software-aiml,Sunnyvale,2026-12-16T20:45:45.733Z,2026-12-16 21:09:43
