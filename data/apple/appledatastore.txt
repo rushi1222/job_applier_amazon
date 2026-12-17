@@ -699,3 +699,5 @@
 200700456,Senior Software Engineer, Apple Ads,https://jobs.apple.com/en-us/details/200700456/senior-software-engineer-apple-ads,Austin,2026-12-17T17:43:54.432Z,2026-12-17 18:09:38
 200700587,Embedded Software Infrastructure Engineer,https://jobs.apple.com/en-us/details/200700587/embedded-software-infrastructure-engineer,Cupertino,2026-12-17T18:26:13.069Z,2026-12-17 18:37:49
 200700583,Embedded Software Infrastructure Engineer,https://jobs.apple.com/en-us/details/200700583/embedded-software-infrastructure-engineer,Cupertino,2026-12-17T18:25:29.458Z,2026-12-17 18:37:49
+200700585,Sr. Software Development Engineer, AI & Data Platforms (AiDP),https://jobs.apple.com/en-us/details/200700585/sr-software-development-engineer-ai-data-platforms-aidp,Sunnyvale,2026-12-17T18:43:46.173Z,2026-12-17 19:08:27
+200700626,Software Engineering Manager, Private Cloud Compute,https://jobs.apple.com/en-us/details/200700626/software-engineering-manager-private-cloud-compute,Seattle,2026-12-17T18:41:53.945Z,2026-12-17 19:08:27
