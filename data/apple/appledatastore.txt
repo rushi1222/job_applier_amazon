@@ -702,3 +702,4 @@
 200700585,Sr. Software Development Engineer, AI & Data Platforms (AiDP),https://jobs.apple.com/en-us/details/200700585/sr-software-development-engineer-ai-data-platforms-aidp,Sunnyvale,2026-12-17T18:43:46.173Z,2026-12-17 19:08:27
 200700626,Software Engineering Manager, Private Cloud Compute,https://jobs.apple.com/en-us/details/200700626/software-engineering-manager-private-cloud-compute,Seattle,2026-12-17T18:41:53.945Z,2026-12-17 19:08:27
 200701142,Software Engineer, System Services & Daemons, Core OS,https://jobs.apple.com/en-us/details/200701142/software-engineer-system-services-daemons-core-os,Beaverton,2026-12-17T20:18:36.350Z,2026-12-17 20:37:19
+200701285,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200701285/camera-embedded-software-engineer,Cupertino,2026-12-17T23:02:09.491Z,2026-12-17 23:08:27
