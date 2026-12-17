@@ -695,3 +695,4 @@
 200700355,Senior Software Engineer, AI/ML Compute Platform,https://jobs.apple.com/en-us/details/200700355/senior-software-engineer-ai-ml-compute-platform,Cupertino,2026-12-17T00:58:25.271Z,2026-12-17 01:09:43
 200700533,Software Engineering Manager, ACDI,https://jobs.apple.com/en-us/details/200700533/software-engineering-manager-acdi,Cupertino,2026-12-17T00:56:57.860Z,2026-12-17 01:09:43
 200700596,Software Engineer, Accessibility,https://jobs.apple.com/en-us/details/200700596/software-engineer-accessibility,Cupertino,2026-12-17T03:29:52.136Z,2026-12-17 03:36:46
+200698326,Localization Software Engineer,https://jobs.apple.com/en-us/details/200698326/localization-software-engineer,Cupertino,2026-12-17T17:21:23.671Z,2026-12-17 17:37:01
