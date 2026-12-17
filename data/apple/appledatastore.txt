@@ -692,3 +692,5 @@
 200700503,Software Development Engineer in Test, Full Stack, Creativity Apps,https://jobs.apple.com/en-us/details/200700503/software-development-engineer-in-test-full-stack-creativity-apps,Cupertino,2026-12-16T22:11:53.433Z,2026-12-16 22:37:06
 200699911,ASE Observability - Software Engineer,https://jobs.apple.com/en-us/details/200699911/ase-observability-software-engineer,Seattle,2026-12-16T23:58:04.234Z,2026-12-17 00:18:21
 200700325,Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform,https://jobs.apple.com/en-us/details/200700325/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform,Austin Metro Area,2026-12-17T00:29:59.813Z,2026-12-17 00:46:18
+200700355,Senior Software Engineer, AI/ML Compute Platform,https://jobs.apple.com/en-us/details/200700355/senior-software-engineer-ai-ml-compute-platform,Cupertino,2026-12-17T00:58:25.271Z,2026-12-17 01:09:43
+200700533,Software Engineering Manager, ACDI,https://jobs.apple.com/en-us/details/200700533/software-engineering-manager-acdi,Cupertino,2026-12-17T00:56:57.860Z,2026-12-17 01:09:43
