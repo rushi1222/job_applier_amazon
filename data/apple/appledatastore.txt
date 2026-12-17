@@ -697,3 +697,5 @@
 200700596,Software Engineer, Accessibility,https://jobs.apple.com/en-us/details/200700596/software-engineer-accessibility,Cupertino,2026-12-17T03:29:52.136Z,2026-12-17 03:36:46
 200698326,Localization Software Engineer,https://jobs.apple.com/en-us/details/200698326/localization-software-engineer,Cupertino,2026-12-17T17:21:23.671Z,2026-12-17 17:37:01
 200700456,Senior Software Engineer, Apple Ads,https://jobs.apple.com/en-us/details/200700456/senior-software-engineer-apple-ads,Austin,2026-12-17T17:43:54.432Z,2026-12-17 18:09:38
+200700587,Embedded Software Infrastructure Engineer,https://jobs.apple.com/en-us/details/200700587/embedded-software-infrastructure-engineer,Cupertino,2026-12-17T18:26:13.069Z,2026-12-17 18:37:49
+200700583,Embedded Software Infrastructure Engineer,https://jobs.apple.com/en-us/details/200700583/embedded-software-infrastructure-engineer,Cupertino,2026-12-17T18:25:29.458Z,2026-12-17 18:37:49
