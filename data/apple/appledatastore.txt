@@ -710,3 +710,5 @@
 200701727,Software Development Engineer - iOS for Keyboard,https://jobs.apple.com/en-us/details/200701727/software-development-engineer-ios-for-keyboard,Cupertino,2026-12-19T01:20:07.321Z,2026-12-19 01:38:33
 200701763,iOS & macOS Software Engineer, Screen Time,https://jobs.apple.com/en-us/details/200701763/ios-macos-software-engineer-screen-time,Cupertino,2026-12-19T01:20:04.165Z,2026-12-19 01:38:33
 200701810,Senior UI Software Engineer, Photos Workflows,https://jobs.apple.com/en-us/details/200701810/senior-ui-software-engineer-photos-workflows,Cupertino,2026-12-19T01:20:01.890Z,2026-12-19 01:38:33
+200701860,Software Engineering Manager, Shared Frameworks - Creator Studio,https://jobs.apple.com/en-us/details/200701860/software-engineering-manager-shared-frameworks-creator-studio,Cary,2026-12-19T01:45:32.510Z,2026-12-19 02:10:26
+200701920,Senior Software Engineer, ACDI,https://jobs.apple.com/en-us/details/200701920/senior-software-engineer-acdi,Cupertino,2026-12-19T01:37:43.622Z,2026-12-19 02:10:26
