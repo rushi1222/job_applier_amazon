@@ -712,3 +712,5 @@
 200701810,Senior UI Software Engineer, Photos Workflows,https://jobs.apple.com/en-us/details/200701810/senior-ui-software-engineer-photos-workflows,Cupertino,2026-12-19T01:20:01.890Z,2026-12-19 01:38:33
 200701860,Software Engineering Manager, Shared Frameworks - Creator Studio,https://jobs.apple.com/en-us/details/200701860/software-engineering-manager-shared-frameworks-creator-studio,Cary,2026-12-19T01:45:32.510Z,2026-12-19 02:10:26
 200701920,Senior Software Engineer, ACDI,https://jobs.apple.com/en-us/details/200701920/senior-software-engineer-acdi,Cupertino,2026-12-19T01:37:43.622Z,2026-12-19 02:10:26
+200699654,macOS/iOS Software Engineer, Sensing Software,https://jobs.apple.com/en-us/details/200699654/macos-ios-software-engineer-sensing-software,Sunnyvale,2026-12-19T03:17:06.450Z,2026-12-19 03:36:55
+200701872,Embedded Software Engineer - Firmware,https://jobs.apple.com/en-us/details/200701872/embedded-software-engineer-firmware,Cupertino,2026-12-19T03:16:52.105Z,2026-12-19 03:36:55
