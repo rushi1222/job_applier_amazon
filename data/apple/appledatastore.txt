@@ -705,3 +705,5 @@
 200701285,Camera Embedded Software Engineer,https://jobs.apple.com/en-us/details/200701285/camera-embedded-software-engineer,Cupertino,2026-12-17T23:02:09.491Z,2026-12-17 23:08:27
 200700043,Software Development Engineer Test - Customer Systems ,https://jobs.apple.com/en-us/details/200700043/software-development-engineer-test-customer-systems,Sunnyvale,2026-12-18T00:29:38.220Z,2026-12-18 00:46:13
 200700499,Systems Software Engineer,https://jobs.apple.com/en-us/details/200700499/systems-software-engineer,San Diego,2026-12-18T23:45:59.019Z,2026-12-19 00:17:59
+200701906,Software Engineer, Distributed Build Systems - PA&T,https://jobs.apple.com/en-us/details/200701906/software-engineer-distributed-build-systems-pa-t,Cupertino,2026-12-19T00:30:59.615Z,2026-12-19 00:45:24
+200701823,Sr. Software Engineer, Shared Frameworks - Creator Studio,https://jobs.apple.com/en-us/details/200701823/sr-software-engineer-shared-frameworks-creator-studio,San Diego,2026-12-19T00:21:15.378Z,2026-12-19 00:45:24
