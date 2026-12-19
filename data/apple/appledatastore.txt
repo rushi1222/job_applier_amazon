@@ -707,3 +707,6 @@
 200700499,Systems Software Engineer,https://jobs.apple.com/en-us/details/200700499/systems-software-engineer,San Diego,2026-12-18T23:45:59.019Z,2026-12-19 00:17:59
 200701906,Software Engineer, Distributed Build Systems - PA&T,https://jobs.apple.com/en-us/details/200701906/software-engineer-distributed-build-systems-pa-t,Cupertino,2026-12-19T00:30:59.615Z,2026-12-19 00:45:24
 200701823,Sr. Software Engineer, Shared Frameworks - Creator Studio,https://jobs.apple.com/en-us/details/200701823/sr-software-engineer-shared-frameworks-creator-studio,San Diego,2026-12-19T00:21:15.378Z,2026-12-19 00:45:24
+200701727,Software Development Engineer - iOS for Keyboard,https://jobs.apple.com/en-us/details/200701727/software-development-engineer-ios-for-keyboard,Cupertino,2026-12-19T01:20:07.321Z,2026-12-19 01:38:33
+200701763,iOS & macOS Software Engineer, Screen Time,https://jobs.apple.com/en-us/details/200701763/ios-macos-software-engineer-screen-time,Cupertino,2026-12-19T01:20:04.165Z,2026-12-19 01:38:33
+200701810,Senior UI Software Engineer, Photos Workflows,https://jobs.apple.com/en-us/details/200701810/senior-ui-software-engineer-photos-workflows,Cupertino,2026-12-19T01:20:01.890Z,2026-12-19 01:38:33
