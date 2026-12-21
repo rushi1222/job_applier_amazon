@@ -715,3 +715,4 @@
 200699654,macOS/iOS Software Engineer, Sensing Software,https://jobs.apple.com/en-us/details/200699654/macos-ios-software-engineer-sensing-software,Sunnyvale,2026-12-19T03:17:06.450Z,2026-12-19 03:36:55
 200701872,Embedded Software Engineer - Firmware,https://jobs.apple.com/en-us/details/200701872/embedded-software-engineer-firmware,Cupertino,2026-12-19T03:16:52.105Z,2026-12-19 03:36:55
 200679060,Senior Software Platform Engineer, Apple Pay,https://jobs.apple.com/en-us/details/200679060/senior-software-platform-engineer-apple-pay,New York City,2026-12-21T18:50:40.126Z,2026-12-21 19:08:20
+200695836,Sr Software Engineer (Fullstack Java), eBusiness Services,https://jobs.apple.com/en-us/details/200695836/sr-software-engineer-fullstack-java-ebusiness-services,Sunnyvale,2026-12-21T23:07:03.026Z,2026-12-21 23:08:31
