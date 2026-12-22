@@ -716,3 +716,4 @@
 200701872,Embedded Software Engineer - Firmware,https://jobs.apple.com/en-us/details/200701872/embedded-software-engineer-firmware,Cupertino,2026-12-19T03:16:52.105Z,2026-12-19 03:36:55
 200679060,Senior Software Platform Engineer, Apple Pay,https://jobs.apple.com/en-us/details/200679060/senior-software-platform-engineer-apple-pay,New York City,2026-12-21T18:50:40.126Z,2026-12-21 19:08:20
 200695836,Sr Software Engineer (Fullstack Java), eBusiness Services,https://jobs.apple.com/en-us/details/200695836/sr-software-engineer-fullstack-java-ebusiness-services,Sunnyvale,2026-12-21T23:07:03.026Z,2026-12-21 23:08:31
+200702418,Compute Runtime Software Engineer,https://jobs.apple.com/en-us/details/200702418/compute-runtime-software-engineer,Seattle,2026-12-22T18:19:38.451Z,2026-12-22 18:37:25
