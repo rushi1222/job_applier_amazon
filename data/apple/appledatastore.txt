@@ -721,3 +721,4 @@
 200702583,Job Title Software Development Engineer in Test - Charging & Inductive Power,https://jobs.apple.com/en-us/details/200702583/job-title-software-development-engineer-in-test-charging-inductive-power,San Diego,2026-12-22T20:33:05.252Z,2026-12-22 20:36:54
 200702580,Software Engineer - Device Management & Partners, CoreOS,https://jobs.apple.com/en-us/details/200702580/software-engineer-device-management-partners-coreos,San Diego,2026-12-22T20:33:01.362Z,2026-12-22 20:36:54
 200700248, Software Development Engineer in Test - Energy Technologies,https://jobs.apple.com/en-us/details/200700248/software-development-engineer-in-test-energy-technologies,Cupertino,2026-12-22T20:32:50.111Z,2026-12-22 20:36:54
+200702578,Software Development Engineer in Test,https://jobs.apple.com/en-us/details/200702578/software-development-engineer-in-test,Cupertino,2026-12-22T22:23:37.349Z,2026-12-22 22:37:10
