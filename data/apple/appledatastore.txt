@@ -723,3 +723,4 @@
 200700248, Software Development Engineer in Test - Energy Technologies,https://jobs.apple.com/en-us/details/200700248/software-development-engineer-in-test-energy-technologies,Cupertino,2026-12-22T20:32:50.111Z,2026-12-22 20:36:54
 200702578,Software Development Engineer in Test,https://jobs.apple.com/en-us/details/200702578/software-development-engineer-in-test,Cupertino,2026-12-22T22:23:37.349Z,2026-12-22 22:37:10
 200702797,Software Engineer, Commerce Engineering,https://jobs.apple.com/en-us/details/200702797/software-engineer-commerce-engineering,Seattle,2026-12-23T18:25:15.850Z,2026-12-23 18:36:56
+200702834,Software Development Engineer - Wireless Technologies & Ecosystems,https://jobs.apple.com/en-us/details/200702834/software-development-engineer-wireless-technologies-ecosystems,Cupertino,2026-12-23T21:01:46.204Z,2026-12-23 21:08:48
