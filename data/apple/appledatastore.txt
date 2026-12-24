@@ -727,3 +727,4 @@
 200702844,Wireless Software Development Engineer, Wireless Technologies & Ecosystems,https://jobs.apple.com/en-us/details/200702844/wireless-software-development-engineer-wireless-technologies-ecosystems,Cupertino,2026-12-23T22:09:39.616Z,2026-12-23 22:37:24
 200702527,RealityKit Framework Engineer, Vision Products Software,https://jobs.apple.com/en-us/details/200702527/realitykit-framework-engineer-vision-products-software,Sunnyvale,2026-12-23T22:58:11.243Z,2026-12-23 23:09:01
 200702849,Junior 3D Production Artist, Vision Products Software,https://jobs.apple.com/en-us/details/200702849/junior-3d-production-artist-vision-products-software,Sunnyvale,2026-12-23T22:55:54.586Z,2026-12-23 23:09:01
+200702260,Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software,https://jobs.apple.com/en-us/details/200702260/sr-software-engineer-spatial-media-frameworks-vision-products-software,Sunnyvale,2026-12-23T23:37:08.381Z,2026-12-24 00:18:42
