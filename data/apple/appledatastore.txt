@@ -729,3 +729,4 @@
 200702849,Junior 3D Production Artist, Vision Products Software,https://jobs.apple.com/en-us/details/200702849/junior-3d-production-artist-vision-products-software,Sunnyvale,2026-12-23T22:55:54.586Z,2026-12-23 23:09:01
 200702260,Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software,https://jobs.apple.com/en-us/details/200702260/sr-software-engineer-spatial-media-frameworks-vision-products-software,Sunnyvale,2026-12-23T23:37:08.381Z,2026-12-24 00:18:42
 200699627,Developer Event and Broadcast Producer, WWDR,https://jobs.apple.com/en-us/details/200699627/developer-event-and-broadcast-producer-wwdr,Cupertino,2026-12-24T18:52:22.626Z,2026-12-24 19:08:21
+200701863,Sr Developer Tools Product Designer, Human Interface Design - PA&T,https://jobs.apple.com/en-us/details/200701863/sr-developer-tools-product-designer-human-interface-design-pa-t,Cupertino,2026-12-28T03:40:34.504Z,2026-12-28 04:11:50
